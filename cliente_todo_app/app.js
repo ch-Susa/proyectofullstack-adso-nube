@@ -4,7 +4,11 @@
  */
 
 // URL Base del servidor Backend de la Actividad 5
-const API_URL = "http://127.0.0.1:8000/tareas";
+// Antes local
+// const API_URL = "http://127.0.0.1:8000/tareas";
+
+// Ahora (En la nube - cambia '/tareas' por el endpoint del caso):
+const API_URL = "https://api-adso-grupo-8-susa.onrender.com";
 
 // Elementos del DOM
 const formTarea = document.getElementById("form-tarea");
